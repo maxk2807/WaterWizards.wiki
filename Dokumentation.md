@@ -9,4 +9,4 @@
 
 # CI Pipeline mit [Nuke](https://nuke.build/)
 * Wird automatisch mit jedem Push getriggert auf jedem Branch, bei jedem Pull Request und bei jedem Merge 
-** Führt am Ende eine Code Analyse durch mit CodeQL, dabei wird die Sicherheit des Codes geprüft und "Boilerplate Code" erkannt und dementsprechend angekreidet was bei einem Pull Request beachtet werden sollte und **nicht approved werden darf**
+  * Führt am Ende eine Code Analyse durch mit CodeQL, dabei wird die Sicherheit des Codes geprüft und "Boilerplate Code" erkannt und dementsprechend angekreidet was bei einem Pull Request beachtet werden sollte und **nicht approved werden darf**
