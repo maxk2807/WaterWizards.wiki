@@ -9,7 +9,7 @@
 
 # Techstack
 * C#
-  * [Raylib](https://www.raylib.com/) für die grafische Überfläche
+  * [Raylib](https://www.raylib.com/) für die grafische Oberfläche
   * [LiteNetlib](https://revenantx.github.io/LiteNetLib/index.html) für die Multiplayer Connection
   * [Nuke](https://nuke.build/) für die CI Pipeline
 * [CodeQL](https://codeql.github.com/) für statische Code Analyse
