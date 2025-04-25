@@ -12,6 +12,7 @@
   * [Raylib](https://www.raylib.com/) für die grafische Oberfläche
   * [LiteNetLib](https://revenantx.github.io/LiteNetLib/index.html) für die Multiplayer Connection
   * [Nuke](https://nuke.build/) für die CI Pipeline
+  * [XUnit](https://xunit.net/)
 * [CodeQL](https://codeql.github.com/) für statische Code Analyse
 
 # CI Pipeline mit [Nuke](https://nuke.build/)
