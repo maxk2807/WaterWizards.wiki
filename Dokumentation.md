@@ -23,7 +23,7 @@
   * Plattformübergreifend.
   * Schnelle Setup-Option für prototypische Spiele.
 
-## CI Pipeline mit Nuke
+## Nuke
 * **Verwendung:** Nuke wird für die Erstellung und Ausführung der CI-Pipeline verwendet.
 * **Trigger:** Die Pipeline wird automatisch bei folgenden Ereignissen ausgelöst:
   - Jeder Push auf allen Branches.
