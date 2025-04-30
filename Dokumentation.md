@@ -16,7 +16,32 @@
 * [CodeQL](https://codeql.github.com/) für statische Code Analyse
 
 ## Raylib
+* Wird verwendet, um die grafische Oberfläche des Spiels zu erstellen.
+* Unterstützt einfache und intuitive API-Aufrufe zur Erstellung von 2D- und 3D-Grafiken.
+* Die Integration erlaubt die Darstellung der Map, der Schiffe und Spezialeffekte für Fähigkeiten.
+* Vorteile:
+  * Plattformübergreifend.
+  * Schnelle Setup-Option für prototypische Spiele.
 
-## CI Pipeline mit [Nuke](https://nuke.build/)
-* Wird automatisch mit jedem Push getriggert auf jedem Branch, bei jedem Pull Request und bei jedem Merge 
-  * Führt am Ende eine Code Analyse durch mit CodeQL, dabei wird die Sicherheit des Codes geprüft und "Boilerplate Code" erkannt und dementsprechend angekreidet was bei einem Pull Request beachtet werden sollte und **nicht approved werden darf**
+## CI Pipeline mit Nuke
+* **Verwendung:** Nuke wird für die Erstellung und Ausführung der CI-Pipeline verwendet.
+* **Trigger:** Die Pipeline wird automatisch bei folgenden Ereignissen ausgelöst:
+  - Jeder Push auf allen Branches.
+  - Jeder Pull Request.
+  - Jeder Merge auf einen Branch.
+
+## XUnit
+* Wird verwendet, um die grafische Oberfläche des Spiels zu erstellen.
+* Unterstützt einfache und intuitive API-Aufrufe zur Erstellung von 2D- und 3D-Grafiken.
+* Die Integration erlaubt die Darstellung der Map, der Schiffe und Spezialeffekte für Fähigkeiten.
+* Vorteile:
+  * Plattformübergreifend.
+  * Schnelle Setup-Option für prototypische Spiele.
+
+## CodeQL
+* Wird für die statische Codeanalyse verwendet.
+* Die Integration erfolgt in der CI-Pipeline und wird mit jedem Push, Pull Request und Merge ausgeführt.
+* Identifiziert Sicherheitsprobleme, ineffizienten Code und Boilerplate-Code.
+* Vorteile:
+  * Ermöglicht Sicherheits- und Qualitätskontrollen im Entwicklungsprozess.
+  * Stellt sicher, dass fehlerhafte Pull Requests nicht genehmigt werden.
