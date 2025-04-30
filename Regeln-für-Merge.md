@@ -5,12 +5,12 @@
 # CodeQL
   * Der Code muss ohne **Warnings** und ohne **Errors** durch die CodeQL-Prüfung laufen.
 
+# Docstrings
+  * Am besten Funktionen bei denen nicht sofort klar ist, was diese machen auskommentieren in Docstrings(`///<summary>...`).
+
 # Neue Branches erstellen:
    * Alle neuen Branches **müssen immer von der `dev`-Branch** aus erstellt werden.
      * Dies stellt sicher, dass alle aktuellen Änderungen und Funktionen aus der Entwicklungsumgebung (dev) enthalten sind.
    * Naming-Scheme: **(F/B)(IssueNr.)-(IssueNameKurz)**
      * F/B => Feature/Bug
      * Bitte PascalCase nutzen bei dem Issue Name im Branch
-
-# Docstrings
-  * Am besten Funktionen bei denen nicht sofort klar ist, was diese machen auskommentieren in Docstrings(`///<summary>...`).
