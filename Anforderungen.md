@@ -16,10 +16,15 @@
 - [ ] Kriterium 2: Weitere Bedingungen, die erfüllt sein müssen.
 - [ ] Kriterium 3: (falls zutreffend) Zusätzliche Anforderungen.
 
-## Priorität
+### Priorität
 🟢 **Low**  
 🟡 **Medium**  
 🔴 **High**
+
+### Problems
+* Problem 1
+* Problem 2
+* ...
 
 ## Zeitaufwand (Schätzung)
 - **Story Points:** [z.B. 3]
