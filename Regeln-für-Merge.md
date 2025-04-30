@@ -1,5 +1,5 @@
 # Neue Branches erstellen:
-   * Alle neuen Branches **müssen immer von der `dev`-Branch** aus erstellt werden.
+   * Alle neuen Branches **müssen immer von dem `dev`-Branch** aus erstellt werden.
      * Dies stellt sicher, dass alle aktuellen Änderungen und Funktionen aus der Entwicklungsumgebung (dev) enthalten sind.
    * Naming-Scheme: **(F/B)(IssueNr.)-(IssueNameKurz)**
      * Beispiel: **F55-LoremIpsum**
@@ -14,10 +14,13 @@
   * Der Code muss ohne **Warnings** und ohne **Errors** durch die CodeQL-Prüfung laufen.
 
 # Code Review Pflicht:
-   * Jeder Pull Request **muss von mindestens einer weiteren Person** überprüft werden, bevor er gemerged werden darf.
-     * Wenn mehrere Reviewer angegeben werden, sind diese als optional zu sehen, außer es ist explizit angegeben, dass alle drüber gucken sollen
-   * Selbst erstellte Änderungen dürfen **nicht ohne externe Überprüfung** in einen Branch integriert werden.
+  * Jeder Pull Request **muss von mindestens einer weiteren Person** überprüft werden, bevor er gemerged werden darf.
+    * Wenn mehrere Reviewer angegeben werden, sind diese als optional zu sehen, außer es ist explizit angegeben, dass alle drüber gucken sollen
+  * Selbst erstellte Änderungen dürfen **nicht ohne externe Überprüfung** in einen Branch integriert werden.
 
 # Docstrings
   * Am besten Funktionen bei denen nicht sofort klar ist, was diese machen auskommentieren in Docstrings(`///<summary>...`).
 
+# Zusammenarbeit bei Konflikten:
+  * Bei Merge-Konflikten **müssen mindestens zwei Personen (Reviewer, PR-Ersteller)** zusammenarbeiten, um die Konflikte zu lösen.
+  * Ziel ist es, sicherzustellen, dass die Konfliktlösung korrekt und im Sinne des Projektziels erfolgt.
