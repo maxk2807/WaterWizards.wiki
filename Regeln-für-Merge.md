@@ -24,3 +24,8 @@
 # Zusammenarbeit bei Konflikten:
   * Bei Merge-Konflikten **müssen mindestens zwei Personen (Reviewer, PR-Ersteller)** zusammenarbeiten, um die Konflikte zu lösen.
   * Ziel ist es, sicherzustellen, dass die Konfliktlösung korrekt und im Sinne des Projektziels erfolgt.
+
+# Issues in Pull Requests einpflegen:
+  * Jeder Pull Request **muss ein zugehöriges Issue referenzieren**.
+    * Das Issue sollte im Pull Request klar angegeben und mit der Umsetzung verknüpft sein (z. B. im PR-Beschreibungstext mit `Closes #<IssueNr>`).
+    * Ziel ist es, die Nachverfolgbarkeit zwischen Aufgaben und Codeänderungen sicherzustellen und die Übersicht im Projekt zu verbessern.
