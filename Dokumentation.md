@@ -5,6 +5,7 @@
   * [Nuke](https://nuke.build/) für die CI Pipeline
   * [XUnit](https://xunit.net/), das Testing Environment
 * [CodeQL](https://codeql.github.com/) für statische Code Analyse
+* [docfx](https://dotnet.github.io/docfx/), noch nicht "fest"
 
 ## Raylib
 * Wird verwendet, um die grafische Oberfläche des Spiels zu erstellen.
