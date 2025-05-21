@@ -2,6 +2,7 @@
 * C#
   * [Raylib](https://www.raylib.com/) für die grafische Oberfläche
   * [LiteNetLib](https://revenantx.github.io/LiteNetLib/index.html) für die Multiplayer Connection
+  * [Doc](https://documentation.help/LiteNetLib/be803010-5f1c-1eec-15f7-b45ed2e216da.htm) LiteNetLib Documentation
   * [Nuke](https://nuke.build/) für die CI Pipeline
   * [XUnit](https://xunit.net/), das Testing Environment
 * [CodeQL](https://codeql.github.com/) für statische Code Analyse
