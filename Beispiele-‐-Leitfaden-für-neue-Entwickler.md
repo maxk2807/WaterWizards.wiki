@@ -1,4 +1,4 @@
-# 1) Neue Karte hinzufügen (End-to-End)
+# 1. Neue Karte hinzufügen (End-to-End)
 ## Ziele:
 * Card-Typ in Shared definieren
 * Server-Seite: Effekt implementieren + Factory registrieren
