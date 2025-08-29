@@ -230,7 +230,7 @@ server.SendUnconnectedMessage(response, remoteEndPoint);
 ```
 * Client: LobbyHandler beim Parsen um Zusatzfelder erweitern.
 
-7. Tests (kurzer Startpunkt)
+## 7. Tests (kurzer Startpunkt)
 * Serverseitig: Card-/Handler-Logik gegen GameState testen
 * Beispiel (NUnit/xUnit-ähnlich):
 ```cs
