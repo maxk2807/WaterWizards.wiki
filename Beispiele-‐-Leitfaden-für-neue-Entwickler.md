@@ -89,7 +89,7 @@ public void HandleCast(Cards card, GameBoard.Point target) {
 ```
 1. Netzwerk Protokoll (Server Receive)
 * In Server.Program im Switch-Case „CastCard“ an CardHandler weiterreichen, falls nicht schon vorhanden:
-
+```cs
 // Server – Program.cs (Ausschnitt in NetworkReceiveEvent)
 case "CastCard":
     string type = reader.GetString(); // "Freeze"
@@ -97,7 +97,7 @@ case "CastCard":
     int y = reader.GetInt();
     CardHandler.HandleCast(peer, type, x, y, gameStateManager);
     break;
-
+```
 
 ## 1. Server: Broadcast für State-Update
 * Nach erfolgreicher Anwendung Effekt an alle Clients broadcasten (z. B. „EffectApplied“ oder „BoardUpdate“).
