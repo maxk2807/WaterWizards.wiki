@@ -69,10 +69,10 @@ public static IUtilityCard Create(CardType type) => type switch {
 1. Server: Handler akzeptiert Cast-Nachricht
 * Falls CardHandler die Utility-Karten dispatcht, muss CardType.Freeze unterstützt werden.
 * Prüfe Reichweite/Validierung hier oder im State/Handler.
-1. Client: Icon/Asset
+2. Client: Icon/Asset
 * PNG in src/WaterWizard.Client/Assets/Cards/ ablegen
 * Optional: ActiveCards/CastingUI anpassen, um visuelles Feedback zu geben.
-1. Client: Karte kaufen/ausspielen
+3. Client: Karte kaufen/ausspielen
 * Kaufen: NetworkManager.RequestCardBuy(cardType) nutzt HandleCards.RequestCardBuy(string)
 * Ausspielen: NetworkManager.HandleCast(card, coords) delegiert an HandleCards.HandleCast(...)
 * Stelle sicher, dass HandleCards Freeze als gültigen Typ serialisiert:
