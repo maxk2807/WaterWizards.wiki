@@ -14,6 +14,63 @@ WaterWizardTests: Unit- und Integrationstests für Kernlogik.
 ---
 # High-Level-Komponenten
 
+@startuml
+title WaterWizards – High-Level Komponenten
+
+package "Client (Raylib)" {
+  [Program] --> [GameStateManager]
+  [GameStateManager] --> [GameScreen]
+  [GameStateManager] --> [GameTimer]
+  [GameStateManager] --> [GamePauseManager]
+  [GameStateManager] --> [ChatLogManager]
+  [GameStateManager] ..> [IGameState] : setzt/wechseln
+  [GameScreen] --> [cards/*, ships/*, handler/*]
+  [NetworkManager] --> [HostService]
+  [NetworkManager] --> [ClientService]
+  [NetworkManager] --> [ServerConnection]
+  [GameStateManager] --> [NetworkManager] : PollEvents, Aktionen
+}
+
+package "Shared (Domain)" {
+  [Cards]
+  [CardType]
+  [CardTarget]
+  [CardVariant]
+  [Cell]
+  [CellState]
+  [Ship]
+  [Gold]
+  [Mana]
+  [ShieldEffect]
+  [ThunderEffect]
+  [NetworkUtils]
+  [GameSessionId]
+}
+
+package "Server (LiteNetLib)" {
+  [Program] --> [ServerGameStateManager]
+  [ServerGameStateManager] ..> [IServerGameState]
+  [LobbyState]
+  [PlacementState]
+  [InGameState]
+  [AttackHandler]
+  [CardHandler]
+  [UtilityCardHandler]
+  [RockHandler]
+  [ManaHandler]
+  [GoldHandler]
+  [WindHandler]
+  [ParalizeHandler]
+  [ShipHandler]
+  [RockFactory]
+  [CardAbilities]
+  [GameSessionTimer]
+}
+
+[Client (Raylib)] ..> [Shared (Domain)] : nutzt
+[Server (LiteNetLib)] ..> [Shared (Domain)] : nutzt
+[Client (Raylib)] <..> [Server (LiteNetLib)] : LiteNetLib Messages
+@enduml
 ---
 
 Client-Architektur
@@ -32,6 +89,43 @@ Server-Architektur
 Shared-Ordner
 
 ---
+
+Netzwerkprotokoll
+
+---
+
+Rendering & UI
+
+
+---
+
+Testbarkeit
+
+
+---
+
+Analytics
+
+---
+
+
+Deployment/Start
+
+
+
+---
+
+Nichtfunktionale Aspekte
+
+
+---
+
+Risiken/Trade-offs
+
+
+---
+
+
 
 
 
